@@ -15,19 +15,19 @@
     
 - ***Leggere*** le descrizioni delle [[missioni disponibili.\|missioni disponibili.]]
     
-- ***Scegliere*** un [[mercenario\|mercenario]] da inviare in missione.
+- ***Scegliere*** un [[For a Fistful of Coins/NPC/Mercenari/mercenari\|mercenario]] da inviare in missione.
     
 - ***Attendere*** il [[tempo di missione\|tempo di missione]], visualizzabile sulla [[mappa\|mappa]]
     
-- ***Leggere*** il [[For a Fistful of Coins/Gameplay/Missioni/report\|report]] per visualizzare i risultati delle [[missioni cittadine\|missioni cittadine]].
+- ***Leggere*** il [[For a Fistful of Coins/Gameplay/Missioni/report\|report]] per visualizzare i risultati delle [[For a Fistful of Coins/Gameplay/Missioni/missioni#**1.B.a - DURATA**\|missioni cittadine]].
     
 - ***Chiusura*** della gilda con lo spegnimento della [[lanterna\|lanterna]].
     
 - ***Interagire*** con gli eventuali mercenari rientrati [[prematuramente\|prematuramente]] dalle [[For a Fistful of Coins/Gameplay/Missioni/missioni#^29f423\|missioni regionali]].
 	
-- ***Interagire*** con gli eventuali npc che consegnano [[missioni impreviste\|missioni impreviste]] o con i [[mercanti serali.\|mercanti serali.]]
+- ***Interagire*** con gli eventuali npc che consegnano [[For a Fistful of Coins/Gameplay/Missioni/missioni#***1.C.b - Priorità***\|missioni prioritarie]] o con i [[mercanti serali.\|mercanti serali.]]
 	
-- ***Fare domande*** ai [[For a Fistful of Coins/NPC/Mercenari/mercenari\|mercenari]] presenti in taverna durante l'[[ora di chiusura\|ora di chiusura]].
+- ***Fare domande*** ai [[For a Fistful of Coins/NPC/Mercenari/mercenari\|mercenari]] presenti in taverna durante la [[For a Fistful of Coins/Gameplay/Schede secondarie/Ciclo Giornaliero#**SERA**\|sera]].
     
 - ***Comprendere*** i punti di forza e i punti di debolezza di ogni mercenario.
     
