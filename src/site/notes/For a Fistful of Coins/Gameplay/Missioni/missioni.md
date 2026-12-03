@@ -117,8 +117,12 @@ Ogni 10 monete d'argento si ottiene il valore di 1 monete d'oro
 | Guardie cittadine            | 1 argento - 30 oro    |
 | Gilde                        | 20 oro - 150 oro      |
 | Podestà e conestabili        | 30 oro - 500 oro      |
-| Chierici e persone di chiesa | 1 argento - 500 oro   |{ #424e33}
+| Chierici e persone di chiesa | 1 argento - 500 oro   |
 
+##### ***1.C.b - Priorità***
+Le missioni possono avere due tipi di priorità:
+- Normali: la maggior parte delle missioni, con scadenze e tipologie.
+- Prioritarie: missioni che richiedono l'intervento immediato di un mercenario per una problematica che si sta svolgendo in quel preciso momento.{ #424e33}
 
 ###  **1.D - TIPI DI RAMIFICAZIONI E RISULTATI** 
 A seconda dei vari risultati ottenuti da un [[For a Fistful of Coins/NPC/Mercenari/mercenari\|mercenario]] durante lo svolgimento di una missione, questo determinerà come alcune missioni possano ramificarsi in ulteriori *quests* da portare a termine, connesse direttamente al successo o al fallimento delle stesse.

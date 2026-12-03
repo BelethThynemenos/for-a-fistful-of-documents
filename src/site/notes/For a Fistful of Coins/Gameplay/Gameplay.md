@@ -5,7 +5,7 @@
 # **GAMEPLAY**
 ## **GAME FLOW**
 
-- ***Attendere*** l'apertura della gilda con l'accensione della [[For a Fistful of Coins/Gameplay/Schede secondarie/lanterna\|lanterna]].  
+- ***Attendere*** l'apertura della gilda con l'accensione della [[lanterna\|lanterna]].  
     
 - ***Interagire*** con gli eventuali [[npc\|npc]] e [[mercanti\|mercanti]] che si presentano alla gilda.
     
@@ -21,7 +21,7 @@
     
 - ***Leggere*** il [[For a Fistful of Coins/Gameplay/Missioni/report\|report]] per visualizzare i risultati delle [[missioni cittadine\|missioni cittadine]].
     
-- ***Chiusura*** della gilda con lo spegnimento della [[For a Fistful of Coins/Gameplay/Schede secondarie/lanterna\|lanterna]].
+- ***Chiusura*** della gilda con lo spegnimento della [[lanterna\|lanterna]].
     
 - ***Interagire*** con gli eventuali mercenari rientrati [[prematuramente\|prematuramente]] dalle [[For a Fistful of Coins/Gameplay/Missioni/missioni#^29f423\|missioni regionali]].
 	
