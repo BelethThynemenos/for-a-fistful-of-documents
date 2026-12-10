@@ -64,7 +64,7 @@ La durata di una missione è relativa al tempo che il mercenario impiegherà per
 - **Missioni cittadine**
 { #a81c58}
 
-	- Sono le missioni che si svolgono all'interno delle mappe cittadine, sono da considerarsi come missioni da portare a termine durante la stessa giornata di gioco e possono essere completate usando da 1 a X [[azioni\|azioni]] per [[For a Fistful of Coins/NPC/Mercenari/mercenari\|mercenario]]. Ogni volta che viene completata una missione cittadina, viene riconsegnato alla gilda un [[For a Fistful of Coins/Gameplay/Missioni/report\|report]] con le informazioni relative ai risultati.
+	- Sono le missioni che si svolgono all'interno delle mappe cittadine, sono da considerarsi come missioni da portare a termine durante la stessa giornata di gioco e possono essere completate usando da 1 a X [[azioni\|azioni]] per [[For a Fistful of Coins/NPC/Mercenari/mercenari\|mercenario]]. Ogni volta che viene completata una missione cittadina, viene riconsegnato alla gilda un [[report\|report]] con le informazioni relative ai risultati.
 	
 - **Missioni regionali**
 { #29f423}
@@ -80,7 +80,7 @@ I possibili risultati per una [[For a Fistful of Coins/Gameplay/Missioni/mission
 - **Completata da una gilda rivale** - in questo caso verrà mostrato sul [[giornale\|giornale]] il risultato positivo della missione, con riferimento a quale gilda ha completato la missione.
 
 I possibili risultati per una [[For a Fistful of Coins/Gameplay/Missioni/missioni#^a81c58\|missione cittadina]] scaduta e non completata dal giocatore sono:
-- **Fallita** - scompare dalla mappa e il giocatore riceve un [[For a Fistful of Coins/Gameplay/Missioni/report\|report]] fallimentare dall'[[Araldo\|Araldo]].
+- **Fallita** - scompare dalla mappa e il giocatore riceve un [[report\|report]] fallimentare dall'[[Araldo\|Araldo]].
 
 ### **1.C - TIPI DI RICHIEDENTE DI MISSIONE** 
 determinano i tipi di npc che richiedono aiuto alla gilda per la risoluzione di una missione.
@@ -143,13 +143,13 @@ Una missione ***fallita con conseguenza*** ha le seguenti caratteristiche:
 - Il tratto [[For a Fistful of Coins/NPC/Mercenari/mercenari#**2.D - STATO**\|ferita]] o [[For a Fistful of Coins/NPC/Mercenari/mercenari#**2.D - STATO**\|trauma]] assegnano un valore compreso tra -2 e -3 al rapporto di [[For a Fistful of Coins/NPC/Mercenari/mercenari#**2.C - AFFINITÀ**\|affinità]].
 - Il mercenario ha una probabilità del 50% di perdere il proprio [[equipaggiamento\|equipaggiamento]] se ne possiede uno
 - Il mercenario non riporta [[For a Fistful of Coins/Gameplay/Missioni/missioni#***1.C.a - Guadagno*** 1bb2f6\|monete]] dalla missione.
-- La missione viene mostrata sul [[giornale\|giornale]] o sul [[For a Fistful of Coins/Gameplay/Missioni/report\|report]] come ***fallita*** in base alla [[For a Fistful of Coins/Gameplay/Missioni/missioni#**1.A - TIPI DI MISSIONE** 29f42\|tipologia di missione]].
+- La missione viene mostrata sul [[giornale\|giornale]] o sul [[report\|report]] come ***fallita*** in base alla [[For a Fistful of Coins/Gameplay/Missioni/missioni#**1.A - TIPI DI MISSIONE** 29f42\|tipologia di missione]].
 - La missione avanza, se ne possiede uno, sul proprio [[For a Fistful of Coins/Gameplay/Missioni/missioni#**1.D.C - RAMO NARRATIVO**\|ramo narrativo]].
 
 ##### **1.D.b.2 - FALLITA**
 Una missione ***fallita*** ha le seguenti caratteristiche:
 
-- La missione viene mostrata sul [[giornale\|giornale]] o sul [[For a Fistful of Coins/Gameplay/Missioni/report\|report]] come fallita in base alla [[For a Fistful of Coins/Gameplay/Missioni/missioni#**1.A - TIPI DI MISSIONE** 29f42\|tipologia di missione]].
+- La missione viene mostrata sul [[giornale\|giornale]] o sul [[report\|report]] come fallita in base alla [[For a Fistful of Coins/Gameplay/Missioni/missioni#**1.A - TIPI DI MISSIONE** 29f42\|tipologia di missione]].
 - Il mercenario ha una probabilità del 25% di perdere il proprio [[equipaggiamento\|equipaggiamento]] se ne possiede uno
 - Il mercenario non riporta [[For a Fistful of Coins/Gameplay/Missioni/missioni#***1.C.a - Guadagno*** 1bb2f6\|monete]] dalla missione.
 - La missione avanza, se ne possiede uno, sul proprio [[For a Fistful of Coins/Gameplay/Missioni/missioni#**1.D.C - RAMO NARRATIVO**\|ramo narrativo]].
@@ -161,20 +161,20 @@ Una missione ***superata con conseguenza*** ha le seguenti caratteristiche:
 - Il tratto [[For a Fistful of Coins/NPC/Mercenari/mercenari#**2.D - STATO**\|ferita]] o [[For a Fistful of Coins/NPC/Mercenari/mercenari#**2.D - STATO**\|trauma]] assegnano un valore compreso tra -1 e -2 al rapporto di [[For a Fistful of Coins/NPC/Mercenari/mercenari#**2.C - AFFINITÀ**\|affinità]].
 - Il mercenario ha una probabilità del 15% di perdere il proprio [[equipaggiamento\|equipaggiamento]] se ne possiede uno.
 - Il mercenario ha una probabilità del 25% di riportare tra il 50% e il 70% delle [[For a Fistful of Coins/Gameplay/Missioni/missioni#***1.C.a - Guadagno*** 1bb2f6\|monete]] previste dalla missione.
-- La missione viene mostrata sul [[giornale\|giornale]] o sul [[For a Fistful of Coins/Gameplay/Missioni/report\|report]] come ***superata*** in base alla [[For a Fistful of Coins/Gameplay/Missioni/missioni#**1.A - TIPI DI MISSIONE** 29f42\|tipologia di missione]].
+- La missione viene mostrata sul [[giornale\|giornale]] o sul [[report\|report]] come ***superata*** in base alla [[For a Fistful of Coins/Gameplay/Missioni/missioni#**1.A - TIPI DI MISSIONE** 29f42\|tipologia di missione]].
 - La missione avanza, se ne possiede uno, sul proprio [[For a Fistful of Coins/Gameplay/Missioni/missioni#**1.D.C - RAMO NARRATIVO**\|ramo narrativo]].
 
 ##### **1.D.b.4 - SUPERATA**
 Una missione ***superata*** ha le seguenti caratteristiche:
 
-- La missione viene mostrata sul [[giornale\|giornale]] o sul [[For a Fistful of Coins/Gameplay/Missioni/report\|report]] come ***superata*** in base alla [[For a Fistful of Coins/Gameplay/Missioni/missioni#**1.A - TIPI DI MISSIONE** 29f42\|tipologia di missione]].
+- La missione viene mostrata sul [[giornale\|giornale]] o sul [[report\|report]] come ***superata*** in base alla [[For a Fistful of Coins/Gameplay/Missioni/missioni#**1.A - TIPI DI MISSIONE** 29f42\|tipologia di missione]].
 - Il mercenario riporta il 100% delle [[For a Fistful of Coins/Gameplay/Missioni/missioni#***1.C.a - Guadagno*** 1bb2f6\|monete]] previste dalla missione.
 - La missione avanza, se ne possiede uno, sul proprio [[For a Fistful of Coins/Gameplay/Missioni/missioni#**1.D.C - RAMO NARRATIVO**\|ramo narrativo]].
 
 ##### **1.D.b.5 - SUPERATA CON BONUS**
 Una missione ***superata con bonus*** ha le seguenti caratteristiche:
 
-- La missione viene mostrata sul [[giornale\|giornale]] o sul [[For a Fistful of Coins/Gameplay/Missioni/report\|report]] come ***superata*** in base alla [[For a Fistful of Coins/Gameplay/Missioni/missioni#**1.A - TIPI DI MISSIONE** 29f42\|tipologia di missione]].
+- La missione viene mostrata sul [[giornale\|giornale]] o sul [[report\|report]] come ***superata*** in base alla [[For a Fistful of Coins/Gameplay/Missioni/missioni#**1.A - TIPI DI MISSIONE** 29f42\|tipologia di missione]].
 - Viene assegnato un valore compreso tra +1 o+2 al rapporto di [[For a Fistful of Coins/NPC/Mercenari/mercenari#**2.A.a - AFFINITÀ**\|affinità]].
 - Il mercenario riporta tra il 110% e il 120% delle [[For a Fistful of Coins/Gameplay/Missioni/missioni#***1.C.a - Guadagno*** 1bb2f6\|monete]] previste dalla missione.
 - Il mercenario riporta un'item se la missione possiede il [[tag dono\|tag dono]].

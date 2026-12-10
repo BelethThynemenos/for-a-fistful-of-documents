@@ -19,7 +19,7 @@
     
 - ***Attendere*** il [[tempo di missione\|tempo di missione]], visualizzabile sulla [[mappa\|mappa]]
     
-- ***Leggere*** il [[For a Fistful of Coins/Gameplay/Missioni/report\|report]] per visualizzare i risultati delle [[missioni cittadine\|missioni cittadine]].
+- ***Leggere*** il [[report\|report]] per visualizzare i risultati delle [[missioni cittadine\|missioni cittadine]].
     
 - ***Chiusura*** della gilda con lo spegnimento della [[lanterna\|lanterna]].
     

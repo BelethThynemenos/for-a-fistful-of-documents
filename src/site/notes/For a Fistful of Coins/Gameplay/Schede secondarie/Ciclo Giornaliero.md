@@ -55,21 +55,21 @@ Il timer viene alterato in due casi:
 
 Durante la fase di **Giornata di lavoro** avvengono i seguenti **eventi fissi:**
 
-- La [lanterna](https://for-a-fistful-of-documents.vercel.app/404) si attiva.
-- Il timer si avvia
+- La lanterna si attiva.
+- Il [[For a Fistful of Coins/Gameplay/Schede secondarie/Ciclo Giornaliero#**2.a - TIMER**\|timer]] si avvia
 - Una notifica comunica al giocatore l'inizio della giornata di lavoro.
-- Inviare mercenari in missioni cittadine o regionali.
-- Ritirare dalla finestra i report delle missioni regionali.
+- Inviare mercenari in [[For a Fistful of Coins/Gameplay/Missioni/missioni#**1.B.b - SCADENZA**\|missioni cittadine o regionali]].
+- Ritirare dalla finestra i [[For a Fistful of Coins/Gameplay/Missioni/missioni#\|report]] delle missioni regionali.
 - Interagire con i mercenari che si presentano al bancone dopo una missione giornaliera fallita per consegnare feedback e guadagni della giornata di lavoro.
 - Gestire i guadagni della gilda e i guadagni da spartire con i mercenari
 
 Durante la **Giornata di lavoro** possono inoltre accadere i seguenti eventi legati alla gestione settimanale e mensile del tempo di gioco.
 
-- Interagire con l'Araldo del Sole Nero che consegna eventuali nuove missioni cittadine.
+- Interagire con l'[[For a Fistful of Coins/NPC/Personaggi secondari/Maellad\|Araldo del Sole Nero]] che consegna eventuali nuove missioni cittadine.
 - Interagire con i Mercanti che si presentano per proporre acquisti al giocatore.
-- NPC si presentano alla gilda con missioni regionali e cittadine [prioritarie](https://for-a-fistful-of-documents.vercel.app/for-a-fistful-of-coins/gameplay/missioni/missioni/#em-strong-1-c-b-priorita-strong-em)
+- NPC si presentano alla gilda con missioni regionali e cittadine [[For a Fistful of Coins/Gameplay/Missioni/missioni#**1.D.D - MISSIONI PRIORITARIE**\|prioritarie]]
 - Nuovi mercenari che si presentano alla porta fuori orario.
-- Giocare ad [Hurram](https://for-a-fistful-of-documents.vercel.app/for-a-fistful-of-coins/hurram/) con i mercenari
+- Giocare ad [[For a Fistful of Coins/Hurram\|Hurram]] con i mercenari
 
 ## **3 - SERA**
 
@@ -77,10 +77,10 @@ La fase della **Sera** inizia nel momento in cui il ***timer*** termina. All'ini
 Il giocatore da quel momento può:
 
 - Chiudere la giornata cliccando le chiavi presenti nell'area della Bacheca
-- Giocare a [Hurram](https://for-a-fistful-of-documents.vercel.app/for-a-fistful-of-coins/hurram/) con i mercenari e i mercanti rimasti in taverna.
+- Giocare a [[For a Fistful of Coins/Hurram\|Hurram]] con i [[For a Fistful of Coins/NPC/Mercenari/mercenari\|mercenari]] e i mercanti rimasti in taverna.
 - Porre domande ai mercenari basandosi sul numero di bicchierini massimi disponibili per la giornata.
 
 Durante la **Sera** possono inoltre accadere i seguenti eventi legati alla gestione settimanale e mensile del tempo di gioco:
 
 - Mercenari inviati in missioni regionali tornano alla Gilda in anticipo a causa di Eventi di Interruzione (meteo, fortuna)
-- NPC si presentano alla gilda con missioni regionali e cittadine [prioritarie](https://for-a-fistful-of-documents.vercel.app/for-a-fistful-of-coins/gameplay/missioni/missioni/#em-strong-1-c-b-priorita-strong-em)
+- NPC si presentano alla gilda con missioni regionali e cittadine [[For a Fistful of Coins/Gameplay/Missioni/missioni#**1.D.D - MISSIONI PRIORITARIE**\|prioritarie]]
