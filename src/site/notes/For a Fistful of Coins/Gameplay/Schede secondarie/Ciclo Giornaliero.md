@@ -27,8 +27,8 @@ Durante il **Primo Mattino** possono inoltre accadere i seguenti eventi legati a
 
 - NPC si presentano alla gilda con missioni regionali e cittadine [[For a Fistful of Coins/Gameplay/Missioni/missioni#\|prioritarie]]
 - I nuovi mercenari che desiderano unirsi alla gilda si presentano e svolgono i dialoghi di presentazione, dichiarando le capacità che pensa di poter mettere al servizio della gilda.
-- [Mercanti](https://for-a-fistful-of-documents.vercel.app/404) con oggetti esclusivi si presentano per mercanteggiare.
-- Il [taverniere](https://for-a-fistful-of-documents.vercel.app/for-a-fistful-of-coins/npc/personaggi-secondari/taverniere/) si presenta al bancone per comunicare con il giocatore.
+- [[Mercanti\|Mercanti]] con oggetti esclusivi si presentano per mercanteggiare.
+- Il [[For a Fistful of Coins/NPC/Personaggi secondari/Taverniere\|taverniere]] si presenta al bancone per comunicare con il giocatore.
 
 ## **2 - GIORNATA DI LAVORO**
 
