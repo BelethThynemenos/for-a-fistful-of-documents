@@ -184,6 +184,8 @@ Una missione ***superata con bonus*** ha le seguenti caratteristiche:
 Per ramo narrativo si intende una serie di missioni concatenate in relazione al risultato ottenuto. Non tutte le missioni possiedono un ramo narrativo e non tutte le missioni avanzano unicamente con il successo. Le missioni possono sia avanzare sul proprio ramo narrativo in base allo stesso e ai risultati ottenuti, venir completati o falliti. 
 Una missione con *ramo narrativo complesso* progredirà nella narrativa sia in caso di fallimento che di successo, mostrando al giocatore le conseguenze delle proprie azioni, positive o negative che siano. Un successo in una missione non corrisponde automaticamente ad un successo per il ramo narrativo, portando il giocatore a valutare con attenzione le proprie scelte e cosa esse comportano.
 
+#### **1.D.D - MISSIONI PRIORITARIE**
+Per missioni prioritarie si intendono tutte le missioni che vengono consegnate da un NPC con urgenza direttamente al bancone della gilda. Le missioni prioritarie richiedono al giocatore di prendere una scelta relativa a problematiche che stanno accadendo in quel momento, inviando in missione un mercenario in un qualsiasi fase della giornata. Le missioni prioritarie vengono assegnate a una giornata relativamente al flusso di gioco settimanale, bilanciando periodi più o meno intensi come numero di eventi
 ## **2 - STRUTTURA TECNICA:**
 Ogni missione è composta da due categorie di fogli di missione:
 

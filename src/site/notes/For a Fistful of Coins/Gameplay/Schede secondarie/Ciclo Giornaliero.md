@@ -6,26 +6,26 @@
 
 Lo sviluppo di una giornata di gioco si divide in fasi:
 
-- [Primo Mattino](https://for-a-fistful-of-documents.vercel.app/for-a-fistful-of-coins/gameplay/schede-secondarie/ciclo-giornaliero/#strong-primo-mattino-strong)
-- [Giornata di lavoro](https://for-a-fistful-of-documents.vercel.app/for-a-fistful-of-coins/gameplay/schede-secondarie/ciclo-giornaliero/#strong-giornata-di-lavoro-strong)
-- [Sera](https://for-a-fistful-of-documents.vercel.app/for-a-fistful-of-coins/gameplay/schede-secondarie/ciclo-giornaliero/#strong-sera-strong)
+- [[For a Fistful of Coins/Gameplay/Schede secondarie/Ciclo Giornaliero#**1 - PRIMO MATTINO**\|Primo Mattino]]
+- [[For a Fistful of Coins/Gameplay/Schede secondarie/Ciclo Giornaliero#**2 - GIORNATA DI LAVORO**\|Giornata di lavoro]]
+- [[For a Fistful of Coins/Gameplay/Schede secondarie/Ciclo Giornaliero#**3 - SERA**\|Sera]]
 
-Ogni fase di gioco è riconoscibile dalle azioni che possono essere svolte o dal tipo di [eventi](https://for-a-fistful-of-documents.vercel.app/404) che possono accadere all'interno di quella specifica fase.
+Ogni fase di gioco è riconoscibile dalle azioni che possono essere svolte o dal tipo di eventi che possono accadere all'interno di quella specifica fase.
 
 ## **1 - PRIMO MATTINO**
 
 La fase del **Primo Mattino** inizia in concomitanza con l'inizio di ogni giornata di gioco.  
 Nella fase del **Primo Mattino** avvengono i seguenti **eventi fissi**:
 
-- Il [taverniere](https://for-a-fistful-of-documents.vercel.app/for-a-fistful-of-coins/npc/personaggi-secondari/taverniere/) comunica con una notifica di aver riempito i [biccherini](https://for-a-fistful-of-documents.vercel.app/404).
+- Il [[For a Fistful of Coins/NPC/Personaggi secondari/Taverniere\|taverniere]] comunica con una notifica di aver riempito i [[biccherini\|biccherini]].
 - Una notifica comunica al giocatore l'apertura della gilda ai mercenari 
-- L'[Araldo del Sole Nero](https://for-a-fistful-of-documents.vercel.app/for-a-fistful-of-coins/npc/personaggi-secondari/maellad/) consegna il giornale e consegna le nuove missioni.
-- Le nuove [missioni](https://for-a-fistful-of-documents.vercel.app/for-a-fistful-of-coins/gameplay/missioni/missioni/) vengono aggiunte alla mappa.
-- I [mercenari](https://for-a-fistful-of-documents.vercel.app/for-a-fistful-of-coins/npc/mercenari/mercenari/) che devono rientrare da una missione, rientrano e svolgono i dialoghi di rientro.
+- L'[[For a Fistful of Coins/NPC/Personaggi secondari/Maellad\|Araldo del Sole Nero]] consegna il giornale e consegna le nuove missioni.
+- Le nuove [[For a Fistful of Coins/Gameplay/Missioni/missioni\|missioni]] vengono aggiunte alla mappa.
+- I [[For a Fistful of Coins/NPC/Mercenari/mercenari\|mercenari]] che devono rientrare da una missione, rientrano e svolgono i dialoghi di rientro.
 
 Durante il **Primo Mattino** possono inoltre accadere i seguenti eventi legati alla gestione settimanale e mensile del tempo di gioco.
 
-- NPC si presentano alla gilda con missioni regionali e cittadine [prioritarie](https://for-a-fistful-of-documents.vercel.app/for-a-fistful-of-coins/gameplay/missioni/missioni/#em-strong-1-c-b-priorita-strong-em)
+- NPC si presentano alla gilda con missioni regionali e cittadine [[For a Fistful of Coins/Gameplay/Missioni/missioni#\|prioritarie]]
 - I nuovi mercenari che desiderano unirsi alla gilda si presentano e svolgono i dialoghi di presentazione, dichiarando le capacità che pensa di poter mettere al servizio della gilda.
 - [Mercanti](https://for-a-fistful-of-documents.vercel.app/404) con oggetti esclusivi si presentano per mercanteggiare.
 - Il [taverniere](https://for-a-fistful-of-documents.vercel.app/for-a-fistful-of-coins/npc/personaggi-secondari/taverniere/) si presenta al bancone per comunicare con il giocatore.
