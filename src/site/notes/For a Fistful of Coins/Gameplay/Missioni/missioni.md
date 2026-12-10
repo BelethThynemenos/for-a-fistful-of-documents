@@ -117,8 +117,7 @@ Ogni 10 monete d'argento si ottiene il valore di 1 monete d'oro
 | Guardie cittadine            | 1 argento - 30 oro    |
 | Gilde                        | 20 oro - 150 oro      |
 | Podestà e conestabili        | 30 oro - 500 oro      |
-| Chierici e persone di chiesa | 1 argento - 500 oro   |{ #424e33}
-
+| Chierici e persone di chiesa | 1 argento - 500 oro   |{ #424e33}
 
 ###  **1.D - TIPI DI RAMIFICAZIONI E RISULTATI** 
 A seconda dei vari risultati ottenuti da un [[For a Fistful of Coins/NPC/Mercenari/mercenari\|mercenario]] durante lo svolgimento di una missione, questo determinerà come alcune missioni possano ramificarsi in ulteriori *quests* da portare a termine, connesse direttamente al successo o al fallimento delle stesse.
@@ -208,9 +207,11 @@ Ogni missione è composta da due categorie di fogli di missione:
 ## **3 - STRUTTURA ESECUTIVA**
 
 Per portare a termine le missioni il giocatore ha a disposizione due tipi di risorse in base alla tipologia delle stesse:
-- AZIONI
+- TEMPO
 - CAROVANE
-### **3.A - AZIONI**
-Il giocatore ha a disposizione le ***AZIONI*** per portare a termine le missioni cittadine. 
-Le azioni sono una risorsa indicativa del tempo impiegato da un mercenario a portare a termine una missione in città ed è una risorsa non esplicita.
-
+### **3.A - TEMPO**
+Il tempo è la principale risorsa che il giocatore spende per portare a termine le [[For a Fistful of Coins/Gameplay/Missioni/missioni#**1.B.a - DURATA**\|missioni cittadine]]. Ogni missione cittadina ha una durata in ***ORE***, che rappresenta il tempo diegetico di gioco e una durata in ***SECONDI*** che rappresenta la durata di ogni missione relativa alla [[For a Fistful of Coins/Gameplay/Schede secondarie/Ciclo Giornaliero#**2 - GIORNATA DI LAVORO**\|giornata di lavoro]] e in relazione al [[For a Fistful of Coins/Gameplay/Schede secondarie/Ciclo Giornaliero#**2.a - TIMER**\|timer]].
+La durata di una [[For a Fistful of Coins/Gameplay/Missioni/missioni#**1.B.a - DURATA**\|missione cittadina]] ha le seguenti componenti di tempo che determinano la durata in secondi:
+- Tempo di andata
+- Tempo di svolgimento
+- Tempo di ritorno
